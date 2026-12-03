@@ -1,4 +1,4 @@
 <metadata>
     <option iso="es" name="Español">Layout de AC3 para mapear andenes y aceras: obstáculos, peldaños y bordillos, postes, cruces, ancho, superficie y señales de ciclorruta.</option>
-    <github username="ac3colombia" repo="osmtracker-layouts" branch="main" />
+    <github username="ac3colombia" repo="osmtracker-android-layouts" branch="master" />
 </metadata>
