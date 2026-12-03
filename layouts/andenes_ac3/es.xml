@@ -23,8 +23,8 @@
       <button type="page" label="Postes y luz" icon="andenes_ac3_icons/postes_y_luz.png" targetlayout="postes" />
     </row>
     <row>
-      <button type="tag" label="Cruce desfasado (ver nota)" icon="andenes_ac3_icons/cruce_desfasado_ver_nota.png" />
-      <button type="tag" label="Problema (ver nota)" icon="andenes_ac3_icons/problema_ver_nota.png" />
+      <button type="tag" label="Cruce desfasado" icon="andenes_ac3_icons/cruce_desfasado.png" />
+      <button type="tag" label="Problema" icon="andenes_ac3_icons/problema.png" />
       <button type="page" label="Respaldo StreetComplete" icon="andenes_ac3_icons/respaldo_streetcomplete.png" targetlayout="respaldo" />
     </row>
   </layout>
@@ -76,7 +76,7 @@
   </layout>
   <layout name="ancho">
     <row>
-      <button type="tag" label="Ancho menos de 1.2" icon="andenes_ac3_icons/ancho_menos_de_1_2.png" />
+      <button type="tag" label="Ancho &lt;1.2" icon="andenes_ac3_icons/ancho_1_2.png" />
       <button type="tag" label="Ancho 1.2" icon="andenes_ac3_icons/ancho_1_2.png" />
       <button type="tag" label="Ancho 1.5" icon="andenes_ac3_icons/ancho_1_5.png" />
     </row>
@@ -87,8 +87,8 @@
     </row>
     <row>
       <button type="tag" label="Ancho 3.0" icon="andenes_ac3_icons/ancho_3_0.png" />
-      <button type="tag" label="Ancho 3.5 o más" icon="andenes_ac3_icons/ancho_3_5_o_mas.png" />
-      <button type="tag" label="Estrechamiento (ver nota)" icon="andenes_ac3_icons/estrechamiento_ver_nota.png" />
+      <button type="tag" label="Ancho 3.5+" icon="andenes_ac3_icons/ancho_3_5.png" />
+      <button type="tag" label="Estrechamiento" icon="andenes_ac3_icons/estrechamiento.png" />
     </row>
     <row>
       <button type="tag" label="Cambia ancho" icon="andenes_ac3_icons/cambia_ancho.png" />
@@ -98,13 +98,13 @@
   </layout>
   <layout name="pendientes">
     <row>
-      <button type="tag" label="Rampa peatonal (% en voz o texto)" icon="andenes_ac3_icons/rampa_peatonal_en_voz_o_texto.png" />
-      <button type="tag" label="Rampa vehicular (% en voz o texto)" icon="andenes_ac3_icons/rampa_vehicular_en_voz_o_texto.png" />
+      <button type="tag" label="Rampa peatonal %" icon="andenes_ac3_icons/rampa_peatonal.png" />
+      <button type="tag" label="Rampa vehicular %" icon="andenes_ac3_icons/rampa_vehicular.png" />
       <button type="tag" label="Descanso de rampa" icon="andenes_ac3_icons/descanso_de_rampa.png" />
     </row>
     <row>
-      <button type="tag" label="Pendiente a lo largo (% en voz o texto)" icon="andenes_ac3_icons/pendiente_a_lo_largo_en_voz_o_texto.png" />
-      <button type="tag" label="Pendiente transversal (% en voz o texto)" icon="andenes_ac3_icons/pendiente_transversal_en_voz_o_texto.png" />
+      <button type="tag" label="Pendiente a lo largo %" icon="andenes_ac3_icons/pendiente_a_lo_largo.png" />
+      <button type="tag" label="Pendiente transversal %" icon="andenes_ac3_icons/pendiente_transversal.png" />
       <button type="tag" label="-" icon="andenes_ac3_icons/vacio.png" />
     </row>
   </layout>
@@ -122,9 +122,9 @@
   </layout>
   <layout name="senales">
     <row>
-      <button type="page" label="Ciclorruta: reglamentarias" icon="andenes_ac3_icons/ciclorruta_reglamentarias.png" targetlayout="c_reg" />
-      <button type="page" label="Ciclorruta: preventivas" icon="andenes_ac3_icons/ciclorruta_preventivas.png" targetlayout="c_prev" />
-      <button type="page" label="Ciclorruta: informativas" icon="andenes_ac3_icons/ciclorruta_informativas.png" targetlayout="c_inf" />
+      <button type="page" label="Ciclo reglamentarias" icon="andenes_ac3_icons/ciclo_reglamentarias.png" targetlayout="c_reg" />
+      <button type="page" label="Ciclo preventivas" icon="andenes_ac3_icons/ciclo_preventivas.png" targetlayout="c_prev" />
+      <button type="page" label="Ciclo informativas" icon="andenes_ac3_icons/ciclo_informativas.png" targetlayout="c_inf" />
     </row>
     <row>
       <button type="tag" label="Pare" icon="andenes_ac3_icons/pare.png" />
@@ -134,48 +134,48 @@
     <row>
       <button type="tag" label="Prohibido motos" icon="andenes_ac3_icons/prohibido_motos.png" />
       <button type="tag" label="Señal dañada" icon="andenes_ac3_icons/senal_danada.png" />
-      <button type="tag" label="Otra señal (ver nota)" icon="andenes_ac3_icons/otra_senal_ver_nota.png" />
+      <button type="tag" label="Otra señal" icon="andenes_ac3_icons/otra_senal.png" />
     </row>
   </layout>
   <layout name="c_reg">
     <row>
-      <button type="tag" label="SRC-01 Conserve la derecha" icon="andenes_ac3_icons/src_01_conserve_la_derecha.png" />
-      <button type="tag" label="SRC-02 Descienda de la bicicleta" icon="andenes_ac3_icons/src_02_descienda_de_la_bicicleta.png" />
-      <button type="tag" label="SRC-03 Circulación no compartida" icon="andenes_ac3_icons/src_03_circulacion_no_compartida.png" />
+      <button type="tag" label="SRC-01 Derecha" icon="andenes_ac3_icons/src_01_derecha.png" />
+      <button type="tag" label="SRC-02 Descienda" icon="andenes_ac3_icons/src_02_descienda.png" />
+      <button type="tag" label="SRC-03 No compartida" icon="andenes_ac3_icons/src_03_no_compartida.png" />
     </row>
     <row>
-      <button type="tag" label="SRC-04 Prohibido mascotas" icon="andenes_ac3_icons/src_04_prohibido_mascotas.png" />
-      <button type="tag" label="SRC-05 Circulación compartida" icon="andenes_ac3_icons/src_05_circulacion_compartida.png" />
-      <button type="tag" label="SR-22 Prohibido bicicletas" icon="andenes_ac3_icons/sr_22_prohibido_bicicletas.png" />
+      <button type="tag" label="SRC-04 Sin mascotas" icon="andenes_ac3_icons/src_04_sin_mascotas.png" />
+      <button type="tag" label="SRC-05 Compartida" icon="andenes_ac3_icons/src_05_compartida.png" />
+      <button type="tag" label="SR-22 No bicis" icon="andenes_ac3_icons/sr_22_no_bicis.png" />
     </row>
   </layout>
   <layout name="c_prev">
     <row>
-      <button type="tag" label="SPC-01 Vehículos en ciclorruta" icon="andenes_ac3_icons/spc_01_vehiculos_en_ciclorruta.png" />
-      <button type="tag" label="SPC-02 Descenso fuerte" icon="andenes_ac3_icons/spc_02_descenso_fuerte.png" />
-      <button type="tag" label="SPC-03 Ascenso fuerte" icon="andenes_ac3_icons/spc_03_ascenso_fuerte.png" />
+      <button type="tag" label="SPC-01 Vehículos" icon="andenes_ac3_icons/spc_01_vehiculos.png" />
+      <button type="tag" label="SPC-02 Descenso" icon="andenes_ac3_icons/spc_02_descenso.png" />
+      <button type="tag" label="SPC-03 Ascenso" icon="andenes_ac3_icons/spc_03_ascenso.png" />
     </row>
     <row>
-      <button type="tag" label="SP-59 Ciclistas en la vía" icon="andenes_ac3_icons/sp_59_ciclistas_en_la_via.png" />
-      <button type="tag" label="SP-59A Cruce de ciclistas" icon="andenes_ac3_icons/sp_59a_cruce_de_ciclistas.png" />
+      <button type="tag" label="SP-59 Ciclistas" icon="andenes_ac3_icons/sp_59_ciclistas.png" />
+      <button type="tag" label="SP-59A Cruce bicis" icon="andenes_ac3_icons/sp_59a_cruce_bicis.png" />
       <button type="tag" label="-" icon="andenes_ac3_icons/vacio.png" />
     </row>
   </layout>
   <layout name="c_inf">
     <row>
-      <button type="tag" label="SIC-01 Nombre ciclorruta" icon="andenes_ac3_icons/sic_01_nombre_ciclorruta.png" />
-      <button type="tag" label="SIC-02 Dirección ciclorruta" icon="andenes_ac3_icons/sic_02_direccion_ciclorruta.png" />
-      <button type="tag" label="SIC-03 Cicloparqueadero" icon="andenes_ac3_icons/sic_03_cicloparqueadero.png" />
+      <button type="tag" label="SIC-01 Nombre" icon="andenes_ac3_icons/sic_01_nombre.png" />
+      <button type="tag" label="SIC-02 Dirección" icon="andenes_ac3_icons/sic_02_direccion.png" />
+      <button type="tag" label="SIC-03 Cicloparqueo" icon="andenes_ac3_icons/sic_03_cicloparqueo.png" />
     </row>
     <row>
-      <button type="tag" label="SIC-04 Inicio ciclorruta" icon="andenes_ac3_icons/sic_04_inicio_ciclorruta.png" />
-      <button type="tag" label="SIC-05 Fin ciclorruta" icon="andenes_ac3_icons/sic_05_fin_ciclorruta.png" />
-      <button type="tag" label="SIC-06 Zona compartida" icon="andenes_ac3_icons/sic_06_zona_compartida.png" />
+      <button type="tag" label="SIC-04 Inicio" icon="andenes_ac3_icons/sic_04_inicio.png" />
+      <button type="tag" label="SIC-05 Fin" icon="andenes_ac3_icons/sic_05_fin.png" />
+      <button type="tag" label="SIC-06 Compartida" icon="andenes_ac3_icons/sic_06_compartida.png" />
     </row>
     <row>
-      <button type="tag" label="SIC-07 Inicio ciclobanda" icon="andenes_ac3_icons/sic_07_inicio_ciclobanda.png" />
-      <button type="tag" label="SIC-08 Fin ciclobanda" icon="andenes_ac3_icons/sic_08_fin_ciclobanda.png" />
-      <button type="tag" label="SI-11 Vía para ciclistas" icon="andenes_ac3_icons/si_11_via_para_ciclistas.png" />
+      <button type="tag" label="SIC-07 Inicio banda" icon="andenes_ac3_icons/sic_07_inicio_banda.png" />
+      <button type="tag" label="SIC-08 Fin banda" icon="andenes_ac3_icons/sic_08_fin_banda.png" />
+      <button type="tag" label="SI-11 Ciclovía" icon="andenes_ac3_icons/si_11_ciclovia.png" />
     </row>
   </layout>
   <layout name="paraderos">
@@ -187,7 +187,7 @@
     <row>
       <button type="tag" label="Braille sí" icon="andenes_ac3_icons/braille_si.png" />
       <button type="tag" label="Braille no" icon="andenes_ac3_icons/braille_no.png" />
-      <button type="tag" label="Inicio vueltas a la señal" icon="andenes_ac3_icons/inicio_vueltas_a_la_senal.png" />
+      <button type="tag" label="Vueltas a la señal" icon="andenes_ac3_icons/vueltas_a_la_senal.png" />
     </row>
   </layout>
   <layout name="postes">
@@ -223,7 +223,7 @@
     <row>
       <button type="tag" label="Asfalto" icon="andenes_ac3_icons/asfalto.png" />
       <button type="tag" label="Tierra o pasto" icon="andenes_ac3_icons/tierra_o_pasto.png" />
-      <button type="tag" label="Superficie en mal estado" icon="andenes_ac3_icons/superficie_en_mal_estado.png" />
+      <button type="tag" label="Superficie mala" icon="andenes_ac3_icons/superficie_mala.png" />
     </row>
   </layout>
   <layout name="cruces">
@@ -250,7 +250,7 @@
       <button type="tag" label="Vado a ras" icon="andenes_ac3_icons/vado_a_ras.png" />
     </row>
     <row>
-      <button type="tag" label="Alerta táctil en esquina" icon="andenes_ac3_icons/alerta_tactil_en_esquina.png" />
+      <button type="tag" label="Táctil en esquina" icon="andenes_ac3_icons/tactil_en_esquina.png" />
       <button type="tag" label="Esquina sin táctil" icon="andenes_ac3_icons/esquina_sin_tactil.png" />
       <button type="tag" label="-" icon="andenes_ac3_icons/vacio.png" />
     </row>
