@@ -1,6 +1,8 @@
-## Andenes AC3 (borrador v2, 2-dic-2026)
+## Andenes AC3 (v3, 2-dic-2026)
 
 Layout de OSMTracker para el mapatón de andenes y aceras de AC3 con la Secretaría Distrital de Movilidad (Bogotá). Cada botón deja un punto en el GPX con su nombre. Después del evento se exporta el GPX y, en JOSM, se pasa a OSM con la etiqueta sugerida. Los temporales no van a OSM: se pasan a uMap.
+
+**Organización:** el menú principal tiene lo que se levanta con OSMTracker. Lo que se hace con StreetComplete (superficie, cruces y semáforos, bordillos y vados, iluminación, bancas) está en el submenú «Respaldo StreetComplete»: se usa solo si falla la app o OSM.
 
 La columna «Var.» es el número de la variable en el documento de la DIM.
 
@@ -18,4 +20,6 @@ La columna «Var.» es el número de la variable en el documento de la DIM.
 | Superficie | 5 | Concreto, Losetas, Adoquín, Asfalto, Tierra, Mal estado | surface=concrete / concrete:plates / paving_stones / asphalt / ground; smoothness=bad |
 | Postes y luz | 6, 12 | Poste energía, + lámpara, telecom, Lámpara sola, Con señal, Varios usos | power=pole o man_made=utility_pole + utility=*; highway=street_lamp; un solo nodo con todas las etiquetas |
 
-Pendiente: íconos y versión en inglés.
+**Íconos:** [Temaki](https://github.com/rapideditor/temaki) y [Maki](https://github.com/mapbox/maki), los de iD (CC0), en blanco. Las señales son de Wikimedia Commons («Colombia road sign …», dominio público). SIC-01 y SIC-02 no están en Commons y llevan ícono de texto.
+
+Pendiente: versión en inglés.
