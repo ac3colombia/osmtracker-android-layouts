@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Layout de AC3 para el mapatón de andenes y aceras (Bogotá). v3, 2-dic-2026. Íconos: Temaki y Maki (CC0), señales de Wikimedia Commons (dominio público). -->
+<!-- AC3 sidewalk mapping layout (Bogotá). v4, 2-dic-2026. Icons: Temaki and Maki (CC0); signs from Wikimedia Commons (public domain). -->
 <layouts>
   <layout name="root">
     <row>
@@ -168,8 +168,8 @@
       <button type="tag" label="SIC-03 Cicloparqueadero" icon="andenes_ac3_icons/sic_03_cicloparqueadero.png" />
     </row>
     <row>
-      <button type="tag" label="SIC-04 Fin ciclorruta" icon="andenes_ac3_icons/sic_04_fin_ciclorruta.png" />
-      <button type="tag" label="SIC-05 Inicio ciclorruta" icon="andenes_ac3_icons/sic_05_inicio_ciclorruta.png" />
+      <button type="tag" label="SIC-04 Inicio ciclorruta" icon="andenes_ac3_icons/sic_04_inicio_ciclorruta.png" />
+      <button type="tag" label="SIC-05 Fin ciclorruta" icon="andenes_ac3_icons/sic_05_fin_ciclorruta.png" />
       <button type="tag" label="SIC-06 Zona compartida" icon="andenes_ac3_icons/sic_06_zona_compartida.png" />
     </row>
     <row>

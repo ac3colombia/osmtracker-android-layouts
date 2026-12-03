@@ -1,4 +1,4 @@
-## Andenes AC3 (v3, 2-dic-2026)
+## Andenes AC3 (v4, 2-dic-2026)
 
 Layout de OSMTracker para el mapatón de andenes y aceras de AC3 con la Secretaría Distrital de Movilidad (Bogotá). Cada botón deja un punto en el GPX con su nombre. Después del evento se exporta el GPX y, en JOSM, se pasa a OSM con la etiqueta sugerida. Los temporales no van a OSM: se pasan a uMap.
 
@@ -22,4 +22,6 @@ La columna «Var.» es el número de la variable en el documento de la DIM.
 
 **Íconos:** [Temaki](https://github.com/rapideditor/temaki) y [Maki](https://github.com/mapbox/maki), los de iD (CC0), en blanco. Las señales son de Wikimedia Commons («Colombia road sign …», dominio público). SIC-01 y SIC-02 no están en Commons y llevan ícono de texto.
 
-Pendiente: versión en inglés.
+**Idiomas:** español (es.xml) e inglés (en.xml), con los mismos íconos. Íconos de 160 px optimizados: unos 100 KB en total.
+
+**Ojo con SIC-04 y SIC-05:** Wikimedia Commons, que cita el Manual de Señalización Vial, tiene SIC-04 = inicio de ciclorruta y SIC-05 = fin. La guía de la wiki de OSM Colombia los tiene al revés. El layout sigue a Commons; falta confirmarlo en el manual y corregir la wiki si hace falta.

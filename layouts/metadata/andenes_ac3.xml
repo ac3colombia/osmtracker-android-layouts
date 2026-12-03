@@ -1,4 +1,5 @@
 <metadata>
-    <option iso="es" name="Español">Layout de AC3 para mapear andenes y aceras: obstáculos, peldaños y bordillos, postes, cruces, ancho, superficie y señales de ciclorruta.</option>
+    <option iso="es" name="Español">Layout de AC3 para mapear andenes y aceras: obstáculos fijos y temporales, peldaños, ancho, pendientes, podotáctil, señales (con ciclorrutas), paraderos, postes y un respaldo de StreetComplete.</option>
+    <option iso="en" name="English">AC3 layout for sidewalk mapping: fixed and temporary obstacles, steps, width, slopes, tactile paving, signs (including cycleways), bus stops, poles, and a StreetComplete backup menu.</option>
     <github username="ac3colombia" repo="osmtracker-android-layouts" branch="master" />
 </metadata>
