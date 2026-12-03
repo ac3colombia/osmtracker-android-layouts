@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Layout de AC3 para el mapatón de andenes y aceras (Bogotá). Borrador v2, 2-dic-2026. -->
+<layouts>
+  <layout name="root">
+    <row>
+      <button type="picture" label="Foto" />
+      <button type="textnote" label="Nota" />
+      <button type="voicerec" label="Voz" />
+    </row>
+    <row>
+      <button type="page" label="Obstáculos fijos" targetlayout="fijos" />
+      <button type="page" label="Obstáculos temporales" targetlayout="temporales" />
+      <button type="page" label="Peldaños y bordillos" targetlayout="desniveles" />
+    </row>
+    <row>
+      <button type="page" label="Ancho" targetlayout="ancho" />
+      <button type="page" label="Pendientes" targetlayout="pendientes" />
+      <button type="page" label="Podotáctil" targetlayout="podotactil" />
+    </row>
+    <row>
+      <button type="page" label="Cruces y semáforos" targetlayout="cruces" />
+      <button type="page" label="Señales" targetlayout="senales" />
+      <button type="page" label="Paraderos" targetlayout="paraderos" />
+    </row>
+    <row>
+      <button type="page" label="Superficie" targetlayout="superficie" />
+      <button type="page" label="Postes y luz" targetlayout="postes" />
+      <button type="tag" label="Problema (ver nota)" />
+    </row>
+  </layout>
+  <layout name="fijos">
+    <row>
+      <button type="tag" label="Bolardo" />
+      <button type="tag" label="Árbol" />
+      <button type="tag" label="Poste" />
+    </row>
+    <row>
+      <button type="tag" label="Armario de servicios" />
+      <button type="tag" label="Hidrante" />
+      <button type="tag" label="Caneca fija" />
+    </row>
+    <row>
+      <button type="tag" label="Pozo o tapa" />
+      <button type="tag" label="Pozo sin tapa" />
+      <button type="tag" label="Matera o jardinera" />
+    </row>
+    <row>
+      <button type="tag" label="Banca" />
+      <button type="tag" label="Kiosco fijo" />
+      <button type="tag" label="Otro obstáculo fijo" />
+    </row>
+  </layout>
+  <layout name="temporales">
+    <row>
+      <button type="tag" label="Aviso o valla móvil" />
+      <button type="tag" label="Basuras" />
+      <button type="tag" label="Hueco" />
+    </row>
+    <row>
+      <button type="tag" label="Carro estacionado" />
+      <button type="tag" label="Moto estacionada" />
+      <button type="tag" label="Vendedor ambulante" />
+    </row>
+    <row>
+      <button type="tag" label="Escombros" />
+      <button type="tag" label="Obra" />
+      <button type="tag" label="Otro temporal" />
+    </row>
+  </layout>
+  <layout name="desniveles">
+    <row>
+      <button type="tag" label="Peldaño sube" />
+      <button type="tag" label="Peldaño baja" />
+      <button type="tag" label="Escalera" />
+    </row>
+    <row>
+      <button type="tag" label="Bordillo alto" />
+      <button type="tag" label="Bordillo rebajado" />
+      <button type="tag" label="Bordillo a nivel" />
+    </row>
+  </layout>
+  <layout name="ancho">
+    <row>
+      <button type="tag" label="Ancho menos de 1.2" />
+      <button type="tag" label="Ancho 1.2" />
+      <button type="tag" label="Ancho 1.5" />
+    </row>
+    <row>
+      <button type="tag" label="Ancho 1.8" />
+      <button type="tag" label="Ancho 2.0" />
+      <button type="tag" label="Ancho 2.5" />
+    </row>
+    <row>
+      <button type="tag" label="Ancho 3.0" />
+      <button type="tag" label="Ancho 3.5 o más" />
+      <button type="tag" label="Estrechamiento (ver nota)" />
+    </row>
+    <row>
+      <button type="tag" label="Cambia ancho" />
+      <button type="tag" label="Fin de acera" />
+      <button type="tag" label="Sin acera" />
+    </row>
+  </layout>
+  <layout name="pendientes">
+    <row>
+      <button type="tag" label="Rampa peatonal (dictar %)" />
+      <button type="tag" label="Rampa vehicular (dictar %)" />
+      <button type="tag" label="Descanso de rampa" />
+    </row>
+    <row>
+      <button type="tag" label="Pendiente a lo largo (dictar %)" />
+      <button type="tag" label="Pendiente transversal (dictar %)" />
+      <button type="tag" label="-" />
+    </row>
+  </layout>
+  <layout name="podotactil">
+    <row>
+      <button type="tag" label="Guía táctil inicio" />
+      <button type="tag" label="Guía táctil fin" />
+      <button type="tag" label="Alerta táctil en esquina" />
+    </row>
+    <row>
+      <button type="tag" label="Táctil mal puesta" />
+      <button type="tag" label="Táctil dañada" />
+      <button type="tag" label="Esquina sin táctil" />
+    </row>
+  </layout>
+  <layout name="cruces">
+    <row>
+      <button type="tag" label="Cebra" />
+      <button type="tag" label="Cruce sin marcar" />
+      <button type="tag" label="Semáforo peatonal" />
+    </row>
+    <row>
+      <button type="tag" label="Semáforo sonoro" />
+      <button type="tag" label="Semáforo sin sonido" />
+      <button type="tag" label="Semáforo con botón" />
+    </row>
+    <row>
+      <button type="tag" label="Vado rebajado" />
+      <button type="tag" label="Vado a ras" />
+      <button type="tag" label="Esquina sin vado" />
+    </row>
+    <row>
+      <button type="tag" label="Isla o refugio" />
+      <button type="tag" label="Pompeyano" />
+      <button type="tag" label="Cruce desfasado (ver nota)" />
+    </row>
+  </layout>
+  <layout name="senales">
+    <row>
+      <button type="page" label="Ciclorruta: reglamentarias" targetlayout="c_reg" />
+      <button type="page" label="Ciclorruta: preventivas" targetlayout="c_prev" />
+      <button type="page" label="Ciclorruta: informativas" targetlayout="c_inf" />
+    </row>
+    <row>
+      <button type="tag" label="Pare" />
+      <button type="tag" label="Ceda el paso" />
+      <button type="tag" label="Semáforo ciclista" />
+    </row>
+    <row>
+      <button type="tag" label="Prohibido motos en ciclorruta" />
+      <button type="tag" label="Señal dañada" />
+      <button type="tag" label="Otra señal (ver nota)" />
+    </row>
+  </layout>
+  <layout name="c_reg">
+    <row>
+      <button type="tag" label="SRC-01 Conserve la derecha" />
+      <button type="tag" label="SRC-02 Descienda de la bicicleta" />
+      <button type="tag" label="SRC-03 Circulación no compartida" />
+    </row>
+    <row>
+      <button type="tag" label="SRC-04 Prohibido mascotas" />
+      <button type="tag" label="SRC-05 Circulación compartida" />
+      <button type="tag" label="SR-22 Prohibido bicicletas" />
+    </row>
+  </layout>
+  <layout name="c_prev">
+    <row>
+      <button type="tag" label="SPC-01 Vehículos en ciclorruta" />
+      <button type="tag" label="SPC-02 Descenso fuerte" />
+      <button type="tag" label="SPC-03 Ascenso fuerte" />
+    </row>
+    <row>
+      <button type="tag" label="SP-59 Ciclistas en la vía" />
+      <button type="tag" label="SP-59A Cruce de ciclistas" />
+      <button type="tag" label="-" />
+    </row>
+  </layout>
+  <layout name="c_inf">
+    <row>
+      <button type="tag" label="SIC-01 Nombre ciclorruta" />
+      <button type="tag" label="SIC-02 Dirección ciclorruta" />
+      <button type="tag" label="SIC-03 Cicloparqueadero" />
+    </row>
+    <row>
+      <button type="tag" label="SIC-04 Fin ciclorruta" />
+      <button type="tag" label="SIC-05 Inicio ciclorruta" />
+      <button type="tag" label="SIC-06 Zona compartida" />
+    </row>
+    <row>
+      <button type="tag" label="SIC-07 Inicio ciclobanda" />
+      <button type="tag" label="SIC-08 Fin ciclobanda" />
+      <button type="tag" label="SI-11 Vía para ciclistas" />
+    </row>
+  </layout>
+  <layout name="paraderos">
+    <row>
+      <button type="tag" label="Paradero SITP" />
+      <button type="tag" label="Estación TransMilenio" />
+      <button type="tag" label="Tabla de rutas" />
+    </row>
+    <row>
+      <button type="tag" label="Braille sí" />
+      <button type="tag" label="Braille no" />
+      <button type="tag" label="Inicio vueltas a la señal" />
+    </row>
+  </layout>
+  <layout name="superficie">
+    <row>
+      <button type="tag" label="Concreto" />
+      <button type="tag" label="Losetas de concreto" />
+      <button type="tag" label="Adoquín" />
+    </row>
+    <row>
+      <button type="tag" label="Asfalto" />
+      <button type="tag" label="Tierra o pasto" />
+      <button type="tag" label="Superficie en mal estado" />
+    </row>
+  </layout>
+  <layout name="postes">
+    <row>
+      <button type="tag" label="Poste energía" />
+      <button type="tag" label="Poste energía + lámpara" />
+      <button type="tag" label="Poste telecom" />
+    </row>
+    <row>
+      <button type="tag" label="Lámpara sola" />
+      <button type="tag" label="Poste con señal" />
+      <button type="tag" label="Poste varios usos" />
+    </row>
+  </layout>
+</layouts>

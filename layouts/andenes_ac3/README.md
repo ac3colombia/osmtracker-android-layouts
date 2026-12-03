@@ -1,0 +1,21 @@
+## Andenes AC3 (borrador v2, 2-dic-2026)
+
+Layout de OSMTracker para el mapatón de andenes y aceras de AC3 con la Secretaría Distrital de Movilidad (Bogotá). Cada botón deja un punto en el GPX con su nombre. Después del evento se exporta el GPX y, en JOSM, se pasa a OSM con la etiqueta sugerida. Los temporales no van a OSM: se pasan a uMap.
+
+La columna «Var.» es el número de la variable en el documento de la DIM.
+
+| Pantalla | Var. | Botones | Etiqueta OSM sugerida |
+|---|---|---|---|
+| Obstáculos fijos | 6 | Bolardo, Árbol, Poste, Armario, Hidrante, Caneca, Pozo o tapa, Matera, Banca, Kiosco | barrier=bollard, natural=tree, ver «Postes», man_made=street_cabinet, emergency=fire_hydrant, amenity=waste_basket, man_made=manhole, barrier=planter, amenity=bench, shop=kiosk. Si angosta el paso: nodo sobre el footway con maxwidth:physical |
+| Obstáculos temporales | 7 | Aviso, Basuras, Hueco, Carro, Moto, Vendedor, Escombros, Obra | No van a OSM: capa temática en uMap |
+| Peldaños y bordillos | 9, 18-19 | Peldaño sube/baja, Escalera, Bordillo alto/rebajado/a nivel | Peldaño suelto: nodo barrier=step + height (en discusión en el foro); escalera: highway=steps + step_count; barrier=kerb + kerb=raised/lowered/flush |
+| Ancho | 4 | <1.2 a 3.5+, Estrechamiento, Cambia ancho, Fin de acera, Sin acera | width = ancho libre mínimo del tramo (cortar cada 0,5 m de cambio); estrechamiento: maxwidth:physical en un nodo; sidewalk=no en la vía |
+| Pendientes | 3, 8 | Rampa peatonal/vehicular, Descanso, A lo largo, Transversal (dictar el % en nota de voz) | incline=% / incline:across=%; descanso incline=0% |
+| Podotáctil | 11 | Guía inicio/fin, Alerta en esquina, Mal puesta, Dañada, Esquina sin táctil | tactile_paving=yes/no/incorrect: en el tramo (guía) o en el nodo del bordillo o cruce (alerta) |
+| Cruces y semáforos | 13, 15-19 | Cebra, Sin marcar, Semáforo peatonal, Sonoro/sin sonido, Con botón, Vado rebajado/a ras, Sin vado, Isla, Pompeyano, Cruce desfasado | crossing=*, crossing:markings=zebra, traffic_signals:sound=yes/no, button_operated=yes, barrier=kerb + kerb=*, crossing:island=yes, traffic_calming=table |
+| Señales | 15 | Submenús de ciclorruta (SRC, SPC, SIC) + Pare, Ceda, Semáforo ciclista, Prohibido motos, Dañada, Otra | traffic_sign=CO:<código> (guía de la wiki de OSM Colombia) |
+| Paraderos | 14, 20 | Paradero SITP, Estación TM, Tabla de rutas, Braille sí/no, Inicio vueltas | highway=bus_stop + public_transport=platform; tactile_writing:braille=yes/no (+ :es). Dar 2 vueltas a la señal para ubicarla con la traza |
+| Superficie | 5 | Concreto, Losetas, Adoquín, Asfalto, Tierra, Mal estado | surface=concrete / concrete:plates / paving_stones / asphalt / ground; smoothness=bad |
+| Postes y luz | 6, 12 | Poste energía, + lámpara, telecom, Lámpara sola, Con señal, Varios usos | power=pole o man_made=utility_pole + utility=*; highway=street_lamp; un solo nodo con todas las etiquetas |
+
+Pendiente: íconos y versión en inglés.
