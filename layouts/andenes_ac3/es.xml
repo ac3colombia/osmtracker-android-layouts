@@ -103,13 +103,13 @@
   </layout>
   <layout name="pendientes">
     <row>
-      <button type="tag" label="Rampa peatonal (dictar %)" />
-      <button type="tag" label="Rampa vehicular (dictar %)" />
+      <button type="tag" label="Rampa peatonal (% en voz o texto)" />
+      <button type="tag" label="Rampa vehicular (% en voz o texto)" />
       <button type="tag" label="Descanso de rampa" />
     </row>
     <row>
-      <button type="tag" label="Pendiente a lo largo (dictar %)" />
-      <button type="tag" label="Pendiente transversal (dictar %)" />
+      <button type="tag" label="Pendiente a lo largo (% en voz o texto)" />
+      <button type="tag" label="Pendiente transversal (% en voz o texto)" />
       <button type="tag" label="-" />
     </row>
   </layout>

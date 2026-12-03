@@ -10,7 +10,7 @@ La columna «Var.» es el número de la variable en el documento de la DIM.
 | Obstáculos temporales | 7 | Aviso, Basuras, Hueco, Carro, Moto, Vendedor, Escombros, Obra | No van a OSM: capa temática en uMap |
 | Peldaños y bordillos | 9, 18-19 | Peldaño sube/baja, Escalera, Bordillo alto/rebajado/a nivel | Peldaño suelto: nodo barrier=step + height (en discusión en el foro); escalera: highway=steps + step_count; barrier=kerb + kerb=raised/lowered/flush |
 | Ancho | 4 | <1.2 a 3.5+, Estrechamiento, Cambia ancho, Fin de acera, Sin acera | width = ancho libre mínimo del tramo (cortar cada 0,5 m de cambio); estrechamiento: maxwidth:physical en un nodo; sidewalk=no en la vía |
-| Pendientes | 3, 8 | Rampa peatonal/vehicular, Descanso, A lo largo, Transversal (dictar el % en nota de voz) | incline=% / incline:across=%; descanso incline=0% |
+| Pendientes | 3, 8 | Rampa peatonal/vehicular, Descanso, A lo largo, Transversal (el % se registra con nota de voz o de texto) | incline=% / incline:across=%; descanso incline=0% |
 | Podotáctil | 11 | Guía inicio/fin, Alerta en esquina, Mal puesta, Dañada, Esquina sin táctil | tactile_paving=yes/no/incorrect: en el tramo (guía) o en el nodo del bordillo o cruce (alerta) |
 | Cruces y semáforos | 13, 15-19 | Cebra, Sin marcar, Semáforo peatonal, Sonoro/sin sonido, Con botón, Vado rebajado/a ras, Sin vado, Isla, Pompeyano, Cruce desfasado | crossing=*, crossing:markings=zebra, traffic_signals:sound=yes/no, button_operated=yes, barrier=kerb + kerb=*, crossing:island=yes, traffic_calming=table |
 | Señales | 15 | Submenús de ciclorruta (SRC, SPC, SIC) + Pare, Ceda, Semáforo ciclista, Prohibido motos, Dañada, Otra | traffic_sign=CO:<código> (guía de la wiki de OSM Colombia) |
