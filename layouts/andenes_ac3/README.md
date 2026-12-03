@@ -6,7 +6,7 @@ La columna «Var.» es el número de la variable en el documento de la DIM.
 
 | Pantalla | Var. | Botones | Etiqueta OSM sugerida |
 |---|---|---|---|
-| Obstáculos fijos | 6 | Bolardo, Árbol, Poste, Armario, Hidrante, Caneca, Pozo o tapa, Matera, Banca, Kiosco | barrier=bollard, natural=tree, ver «Postes», man_made=street_cabinet, emergency=fire_hydrant, amenity=waste_basket, man_made=manhole, barrier=planter, amenity=bench, shop=kiosk. Si angosta el paso: nodo sobre el footway con maxwidth:physical |
+| Obstáculos fijos | 6 | Bolardo, Árbol, Poste, Armario, Hidrante, Caneca, Pozo o tapa, Matera, Banca, Kiosco | barrier=bollard, natural=tree, ver «Postes», man_made=street_cabinet, emergency=fire_hydrant, amenity=waste_basket, man_made=manhole, barrier=planter, amenity=bench, shop=kiosk. Cada objeto en su posición real; solo va sobre el footway si está en la línea de paso (p. ej. bolardos). Si está al borde y angosta el paso: nodo en el footway con maxwidth:physical |
 | Obstáculos temporales | 7 | Aviso, Basuras, Hueco, Carro, Moto, Vendedor, Escombros, Obra | No van a OSM: capa temática en uMap |
 | Peldaños y bordillos | 9, 18-19 | Peldaño sube/baja, Escalera, Bordillo alto/rebajado/a nivel | Peldaño suelto: nodo barrier=step + height (en discusión en el foro); escalera: highway=steps + step_count; barrier=kerb + kerb=raised/lowered/flush |
 | Ancho | 4 | <1.2 a 3.5+, Estrechamiento, Cambia ancho, Fin de acera, Sin acera | width = ancho libre mínimo del tramo (cortar cada 0,5 m de cambio); estrechamiento: maxwidth:physical en un nodo; sidewalk=no en la vía |
