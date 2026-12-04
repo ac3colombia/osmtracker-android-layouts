@@ -1,4 +1,4 @@
-## Andenes AC3 (v5, 2-dic-2026)
+## Andenes AC3 (v6, 3-dic-2026)
 
 Layout de OSMTracker para el mapatón de andenes y aceras de AC3 con la Secretaría Distrital de Movilidad (Bogotá). Cada botón deja un punto en el GPX con su nombre. Después del evento se exporta el GPX y, en JOSM, se pasa a OSM con la etiqueta sugerida. Los temporales no van a OSM: se pasan a uMap.
 
@@ -10,8 +10,8 @@ La columna «Var.» es el número de la variable en el documento de la DIM.
 |---|---|---|---|
 | Obstáculos fijos | 6 | Bolardo, Árbol, Poste, Armario, Hidrante, Caneca, Pozo o tapa, Matera, Banca, Kiosco | barrier=bollard, natural=tree, ver «Postes», man_made=street_cabinet, emergency=fire_hydrant, amenity=waste_basket, man_made=manhole, barrier=planter, amenity=bench, shop=kiosk. Cada objeto en su posición real; solo va sobre el footway si está en la línea de paso (p. ej. bolardos). Si está al borde y angosta el paso: nodo en el footway con maxwidth:physical |
 | Obstáculos temporales | 7 | Aviso, Basuras, Hueco, Carro, Moto, Vendedor, Escombros, Obra | No van a OSM: capa temática en uMap |
-| Peldaños y bordillos | 9, 18-19 | Peldaño sube/baja, Escalera, Bordillo alto/rebajado/a nivel | Peldaño suelto: nodo barrier=step + height (en discusión en el foro); escalera: highway=steps + step_count; barrier=kerb + kerb=raised/lowered/flush |
-| Ancho | 4 | <1.2 a 3.5+, Estrechamiento, Cambia ancho, Fin de acera, Sin acera | width = ancho libre mínimo del tramo (cortar cada 0,5 m de cambio); estrechamiento: maxwidth:physical en un nodo; sidewalk=no en la vía |
+| Peldaños y bordillos | 9, 18-19 | Peldaño sube/baja, Escalera, Bordillo alto/rebajado/a nivel | Peldaño suelto: nodo barrier=step + height (respaldado en el foro, hilo 150951); escalera: highway=steps + step_count; barrier=kerb + kerb=raised/lowered/flush |
+| Ancho y cubierta | 4 | Ancho <0.9, 0.9-1.2, 1.2-1.6, 1.6+; Estrechamiento, Cambia ancho, Fin de acera, Sin acera; Soportal, Marquesina, Fin cubierta | width = ancho libre mínimo del tramo, como número (el valor medido se dicta por voz o texto; por encima de 1,6 se estima con pasos y va en est_width). Solo se corta el tramo cuando cruza 0,9, 1,2 o 1,6. Estrechamiento: maxwidth:physical en un nodo; sidewalk=no en la vía. Soportal: covered=arcade en el tramo; marquesina: covered=yes; se corta el tramo al inicio y al fin de la cubierta |
 | Pendientes | 3, 8 | Rampa peatonal %, Rampa vehicular %, Descanso, Pendiente a lo largo %, Pendiente transversal % (el valor se registra con nota de voz o de texto) | incline=% / incline:across=%; descanso incline=0% |
 | Podotáctil | 11 | Guía inicio/fin, Alerta en esquina, Mal puesta, Dañada, Esquina sin táctil | tactile_paving=yes/no/incorrect: en el tramo (guía) o en el nodo del bordillo o cruce (alerta) |
 | Cruces y semáforos | 13, 15-19 | Cebra, Sin marcar, Semáforo peatonal, Sonoro/sin sonido, Con botón, Vado rebajado/a ras, Sin vado, Isla, Pompeyano, Cruce desfasado | crossing=*, crossing:markings=zebra, traffic_signals:sound=yes/no, button_operated=yes, barrier=kerb + kerb=*, crossing:island=yes, traffic_calming=table |
